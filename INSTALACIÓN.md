@@ -5,7 +5,7 @@ Asegúrate de tener los siguientes requisitos previos en tu sistema:
 * Conexión a Internet
 * Sistema Windows
 
-### Pasos para la instalación:
+### Pasos para la instalación
 
 1. Descarga el archivo de instalación de POKEDLE desde [aquí](https://github.com/dam-dad/Pokedle/releases/tag/Pok%C3%A9mon)
 
