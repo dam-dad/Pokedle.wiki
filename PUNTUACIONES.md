@@ -1,5 +1,3 @@
-# PUNTUACIONES
-
 
 Para el sistema de puntuaciones, las reglas son sencillas:
 > * 10 puntos si aciertas antes de 5 intentos.
